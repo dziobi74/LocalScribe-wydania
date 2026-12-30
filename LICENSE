@@ -1,0 +1,76 @@
+LICENCJA LOCALSCRIBE, wersja 1.0
+Copyright (c) 2026 dziobi74 (https://github.com/dziobi74)
+
+1. Pojęcia
+"Autor" to właściciel konta GitHub dziobi74. "Aplikacja" to LocalScribe: instalator, program, kod źródłowy
+i dokumentacja. "Repozytorium" to prywatne repozytorium dziobi74/LocalScribe w serwisie GitHub.
+
+2. Używanie
+Każdy może bezpłatnie instalować Aplikację i używać jej w dowolnym celu, także zawodowo i komercyjnie.
+Do nagrań, transkrypcji i dokumentów utworzonych w Aplikacji Autor nie nabywa żadnych praw.
+
+3. Przekazywanie innym
+Każdy może przekazywać innym niezmieniony instalator Aplikacji razem z tą licencją. Nie wolno pobierać opłat za
+samą Aplikację.
+
+4. Zmiany
+a) Aplikację może zmieniać osoba, której Autor dał dostęp do Repozytorium, pod warunkiem że zgłosi tam każdą
+   zmianę jako pull request, zanim zacznie jej używać poza testami lub przekaże ją innym.
+b) Zgłaszając zmianę, jej twórca zachowuje prawa autorskie i udziela Autorowi bezpłatnej, niewyłącznej,
+   bezterminowej licencji, bez ograniczeń terytorialnych, na używanie, zwielokrotnianie, zmienianie i
+   rozpowszechnianie tej zmiany jako części Aplikacji, na dowolnych warunkach, z prawem udzielania dalszych licencji.
+   Potwierdza też, że ma do tego prawo.
+c) Kodu źródłowego z Repozytorium nie wolno udostępniać osobom, które nie mają do niego dostępu.
+
+5. Składniki innych autorów
+Składniki innych autorów mają własne licencje. Ich warunki mają pierwszeństwo przed tą licencją, a ich teksty są
+dołączone do Aplikacji. Ta licencja nie ogranicza praw, które z nich wynikają.
+
+6. Odpowiedzialność
+Aplikacja jest udostępniana w stanie, w jakim jest, bez gwarancji. W zakresie dozwolonym przez prawo Autor nie
+odpowiada za szkody wynikłe z jej używania. Transkrypcje i podsumowania mogą zawierać błędy i wymagają sprawdzenia.
+Za zgodność nagrywania z prawem odpowiada osoba, która nagrywa.
+
+7. Pozostałe postanowienia
+Prawa, których ta licencja nie wymienia, pozostają zastrzeżone. Kto istotnie naruszy licencję i nie usunie naruszenia
+w ciągu 30 dni od wezwania, traci udzielone nią prawa. Licencja podlega prawu polskiemu i nie ogranicza praw, których
+prawo nie pozwala wyłączyć. Rozstrzyga wersja polska.
+
+--------------------------------------------------------------------------------------------------------------
+
+LOCALSCRIBE LICENCE, version 1.0 (translation, the Polish version prevails)
+Copyright (c) 2026 dziobi74 (https://github.com/dziobi74)
+
+1. Definitions
+The "Author" is the owner of the GitHub account dziobi74. The "Application" is LocalScribe: the installer, program,
+source code and documentation. The "Repository" is the private repository dziobi74/LocalScribe on GitHub.
+
+2. Use
+Anyone may install and use the Application free of charge for any purpose, including professional and commercial use.
+The Author acquires no rights to recordings, transcripts or documents created with the Application.
+
+3. Sharing
+Anyone may share the unmodified installer of the Application together with this licence. No fee may be charged for
+the Application itself.
+
+4. Modifications
+a) The Application may be modified by a person whom the Author has given access to the Repository, provided that they
+   submit every change there as a pull request before using it outside of testing or sharing it with others.
+b) By submitting a change, its creator keeps the copyright and grants the Author a free, non-exclusive, perpetual,
+   worldwide licence to use, reproduce, modify and distribute the change as part of the Application, on any terms, with
+   the right to sublicense. The creator also confirms that they are entitled to do so.
+c) Source code from the Repository must not be made available to people who do not have access to it.
+
+5. Third-party components
+Third-party components have their own licences. Their terms take precedence over this licence, and their texts are
+included with the Application. This licence does not limit the rights they grant.
+
+6. Liability
+The Application is provided as is, without warranty. To the extent permitted by law, the Author is not liable for
+damage resulting from its use. Transcripts and summaries may contain errors and must be reviewed. The person who
+records is responsible for the lawfulness of the recording.
+
+7. Other provisions
+Rights not mentioned in this licence are reserved. Anyone who materially breaches the licence and does not remedy the
+breach within 30 days of being notified loses the rights it grants. The licence is governed by Polish law and does not
+limit rights that cannot be excluded by law. The Polish version prevails.

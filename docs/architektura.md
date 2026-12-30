@@ -1,6 +1,6 @@
 # Architektura i stos technologiczny
 
-Dokument opisuje LocalScribe w wersji 0.3.0.
+Dokument opisuje LocalScribe w wersji 0.3.2.
 
 ## 1. Założenia
 
@@ -23,7 +23,7 @@ Dokument opisuje LocalScribe w wersji 0.3.0.
 | Rozpoznawanie mowy i języka | TinyASR, TinyLID | Apache 2.0 |
 | Wykrywanie mowy | Silero VAD | MIT |
 | Rozróżnianie mówców | pyannote segmentation 3.0, WeSpeaker ResNet34-LM, sherpa-onnx, ONNX Runtime | MIT, CC BY 4.0, Apache 2.0, MIT |
-| Podsumowania lokalne | Bielik 11B v3.2 Instruct (Q4_K_M), llama.cpp | Apache 2.0, MIT. Pobierane po włączeniu funkcji |
+| Podsumowania lokalne | Bielik 11B v3.2 Instruct (Q4_K_M) z modelem pomocniczym DFlash2, llama.cpp | Apache 2.0, MIT. Pobierane po włączeniu funkcji |
 
 Pełna lista składników i teksty licencji są w aplikacji na ekranie **O aplikacji**.
 
@@ -85,6 +85,7 @@ sequenceDiagram
 
 - Transkrypcję najpierw zatwierdza człowiek, a dopiero potem powstaje podsumowanie.
 - Długa rozmowa jest czytana częściami. Notatki z części zostają w bazie, więc kolejne podsumowanie powstaje szybciej.
+- Na procesorze pisanie przyspiesza mały model pomocniczy. Proponuje kolejne słowa, a Bielik sprawdza każde z nich.
 - Przerwane przetwarzanie można wznowić od ostatniego ukończonego fragmentu.
 - Oryginalny wynik rozpoznawania nie zmienia się. Poprawki tworzą kolejne wersje.
 

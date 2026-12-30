@@ -46,7 +46,7 @@ Obsługiwane pliki: MP4, MKV, MOV, WEBM, AVI, MP3, M4A, WAV, FLAC, OGG, OPUS, AA
 
 - Windows 11 x64 i około 220 MB na modele oraz FFmpeg.
 - OBS Studio 30.2 lub nowsze, jeśli chcesz nagrywać. Do dodawania plików nie jest potrzebne.
-- Do podsumowań na komputerze: dodatkowe 6,8 GB na dysku i zalecane 32 GB pamięci RAM, jeśli nie ma karty graficznej.
+- Do podsumowań na komputerze: dodatkowe 7,9 GB na dysku i zalecane 32 GB pamięci RAM, jeśli nie ma karty graficznej.
 - Do podsumowań w Copilocie: dostęp do Microsoft 365 Copilot.
 
 ### Technologia
@@ -59,6 +59,10 @@ Stos technologiczny, budowę aplikacji i zasady bezpieczeństwa opisuje [docs/ar
 - Za poinformowanie uczestników i podstawę prawną nagrania odpowiada osoba nagrywająca.
 - Instalator nie jest podpisany certyfikatem, więc Windows może pokazać ostrzeżenie SmartScreen.
 - Składniki aplikacji i ich licencje są opisane na ekranie **O aplikacji**.
+
+### Licencja
+
+LocalScribe ma [własną licencję](LICENSE). Każdy może bezpłatnie używać aplikacji, także w firmie, i przekazywać innym niezmieniony instalator. Kod źródłowy jest prywatny. Zmieniać aplikację może osoba z dostępem do kodu, pod warunkiem że zgłosi zmiany do repozytorium autora.
 
 ## English
 
@@ -104,7 +108,7 @@ Supported files: MP4, MKV, MOV, WEBM, AVI, MP3, M4A, WAV, FLAC, OGG, OPUS, AAC, 
 
 - Windows 11 x64 and about 220 MB for the models and FFmpeg.
 - OBS Studio 30.2 or later for recording. It is not needed for adding files.
-- For summaries on the computer: another 6.8 GB of disk space, and 32 GB of RAM is recommended without a graphics card.
+- For summaries on the computer: another 7.9 GB of disk space, and 32 GB of RAM is recommended without a graphics card.
 - For summaries in Copilot: access to Microsoft 365 Copilot.
 
 ### Technology
@@ -118,3 +122,7 @@ The technology stack, architecture and security rules are described in [docs/arc
 - The installer is not code-signed, so Windows may show a SmartScreen warning.
 - The app interface is in Polish.
 - The app's components and their licences are listed on the **O aplikacji** (About) screen.
+
+### Licence
+
+LocalScribe has [its own licence](LICENSE). Anyone may use the app free of charge, also at work, and share the unmodified installer. The source code is private. The app may be modified by people with access to the code, provided that they submit their changes to the author's repository.
