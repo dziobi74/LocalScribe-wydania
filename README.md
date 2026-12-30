@@ -49,6 +49,10 @@ Obsługiwane pliki: MP4, MKV, MOV, WEBM, AVI, MP3, M4A, WAV, FLAC, OGG, OPUS, AA
 - Do podsumowań na komputerze: dodatkowe 6,8 GB na dysku i zalecane 32 GB pamięci RAM, jeśli nie ma karty graficznej.
 - Do podsumowań w Copilocie: dostęp do Microsoft 365 Copilot.
 
+### Technologia
+
+Stos technologiczny, budowę aplikacji i zasady bezpieczeństwa opisuje [docs/architektura.md](docs/architektura.md).
+
 ### O czym pamiętać
 
 - Transkrypcja i podsumowanie mogą zawierać błędy. Przed użyciem trzeba je sprawdzić.
@@ -102,6 +106,10 @@ Supported files: MP4, MKV, MOV, WEBM, AVI, MP3, M4A, WAV, FLAC, OGG, OPUS, AAC, 
 - OBS Studio 30.2 or later for recording. It is not needed for adding files.
 - For summaries on the computer: another 6.8 GB of disk space, and 32 GB of RAM is recommended without a graphics card.
 - For summaries in Copilot: access to Microsoft 365 Copilot.
+
+### Technology
+
+The technology stack, architecture and security rules are described in [docs/architektura.md](docs/architektura.md) (in Polish).
 
 ### Keep in mind
 
